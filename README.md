@@ -50,10 +50,12 @@ streamlit run streamlit_app.py
 
 ### Streamlit Community Cloud
 
-- Repository: `Jesusm1229/universidad-palermo`
+- Repository: `Jesusm1229/universidad-palermo-nlp-rag-legal`
 - Branch: `main`
-- Main file path: `Semestre2/Lenguaje/TP_NLP_RAG_Legal/streamlit_app.py`
+- Main file path: `streamlit_app.py`
 - Access: **Public** (so the professor can open the URL without signing in)
+
+Paper PDF: [`docs/PAPER.pdf`](docs/PAPER.pdf)
 
 Dense backend: `sentence-transformers` with `paraphrase-multilingual-MiniLM-L12-v2` when the model loads.
 If download/import fails, the code falls back to **TF-IDF** and records it in `data/processed/index_meta.json` (never reported as embeddings).
